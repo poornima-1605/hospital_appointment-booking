@@ -1,0 +1,15 @@
+backend/target/
+backend/.mvn/
+backend/mvnw
+backend/mvnw.cmd
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+frontend/node_modules/
+frontend/dist/
+frontend/.env*
+.DS_Store
+Thumbs.db
+*.log
